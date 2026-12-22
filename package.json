@@ -1,0 +1,22 @@
+{
+  "name": "banklearn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BankLearn: an offline digital banking and financial literacy simulator",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "android": "vite build && npx cap sync android && npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "typescript": "^7.1.2",
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}

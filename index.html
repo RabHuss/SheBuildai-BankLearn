@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b4d33">
+  <title>BankLearn</title>
+  <meta name="claude:search" content="BankLearn is an offline mobile app for learning digital banking safely. Learners practise a pretend ATM, a mobile banking app and a mobile wallet with fake money, read short lessons and take a quiz, in English or Hausa. It looks like a phone banking app in dark green, blue and white.">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="bar">
+    <a class="brand" href="#home" aria-label="BankLearn home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 3 10v3h26v-3z" fill="#fff"/><path d="M6 15h3v9H6zm6 0h3v9h-3zm5 0h3v9h-3zm6 0h3v9h-3zM4 26h24v3H4z" fill="#8ec5ff"/></svg>
+      <span>BankLearn</span>
+    </a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ha">HA</button>
+    </div>
+  </header>
+  <p class="banner" id="banner" role="note"></p>
+  <main id="view" tabindex="-1"></main>
+  <nav class="tabs" id="tabs" aria-label="Main"></nav>
+  <div class="scrim" id="dlg" hidden>
+    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dlg-text">
+      <p id="dlg-text"></p>
+      <div class="row end">
+        <button type="button" class="btn ghost" id="dlg-no"></button>
+        <button type="button" class="btn" id="dlg-yes"></button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>
