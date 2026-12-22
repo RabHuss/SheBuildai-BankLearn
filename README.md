@@ -25,7 +25,7 @@ Implementation status is stated carefully. The project has a Vite frontend build
 | Planned / required | Included in the product direction but still needs implementation, content production or testing. |
 | To confirm | Needs review in the actual running app or repository before it can be claimed as complete. |
 
-## 1. Project Concept Document (2 Marks)
+## 1. Project Concept Document 
 
 ### 1.1 Project name and overview
 
@@ -73,7 +73,7 @@ BankLearn provides a guided, interactive simulation of three common digital fina
 
 BankLearn is expected to improve confidence, awareness and practical familiarity with common digital banking processes. By providing a safe space to practise, the application can reduce anxiety around first-time use, help users recognise important security practices and support community-level digital and financial literacy programmes. Impact should be evaluated through task completion, short knowledge checks and user feedback rather than assumed from downloads alone.
 
-## 2. Product Requirements Document (PRD) (2 Marks)
+## 2. Product Requirements Document (PRD) 
 
 ### 2.1 Product overview and objectives
 
@@ -168,7 +168,7 @@ Authentication: No account registration or login is required for the MVP. Avoid 
 | Safety | No real transaction is possible and no real PIN or banking password is requested. |
 | Usability | Pilot users can find the three learning areas and understand how to start and exit a lesson. |
 
-## 3. User Workflow (2 Marks)
+## 3. User Workflow 
 
 ### 3.1 User journey from entry to task completion
 
@@ -255,7 +255,7 @@ WELCOME / LANGUAGE
 - Provide a visible Back or Home action on lesson screens.
 - Show a clear reminder that all balances and transactions are simulated.
 
-## 4. User Interface and User Experience (UI/UX) Design (2 Marks)
+## 4. User Interface and User Experience (UI/UX) Design 
 
 ### 4.1 Design inspiration and references
 
@@ -335,7 +335,7 @@ The current Vite frontend is the implementation base. The prototype should demon
 
 Recommended screen templates: (1) welcome/language template, (2) home dashboard template, (3) learning module template, (4) simulation template, and (5) feedback/summary template.
 
-## 5. Frontend Template (2 Marks)
+## 5. Frontend Template 
 
 ### 5.1 Initial frontend implementation
 
@@ -433,7 +433,7 @@ Keep only one active Capacitor configuration file at the project root. The exact
 
 **Figure 12.** How the app handles missing audio and wrong entries.
 
-## 6. GitHub Repository Setup (5 Marks)
+## 6. GitHub Repository Setup 
 
 ### 6.1 Repository name
 
